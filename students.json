@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Nidhi",
+        "roll_no": 7,
+        "age": 19,
+        "marks": 34.0
+    },
+    {
+        "name": "Mira",
+        "roll_no": 15,
+        "age": 23,
+        "marks": 78.0
+    }
+]
